@@ -1,5 +1,3 @@
-# workflow-analysis-excel-power-bi
-Practice project analyzing task processing time and errors on a sample dataset I created, in Excel and Power BI
 # Workflow Analysis: Processing Time and Errors (Excel and Power BI)
 
 A practice project where I analyze how long three tasks take and how many errors each one produces. The data is a small sample dataset that I created myself. It is not real company data.
